@@ -364,3 +364,9 @@ function ZohoNavigator({ treeData }) {
     </div>
   );
 }
+
+/* Expose globally so index.html's bootstrap script can reference it
+   regardless of how Babel standalone scopes the eval context.       */
+if (typeof window !== 'undefined') {
+  window.ZohoNavigator = ZohoNavigator;
+}

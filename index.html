@@ -147,31 +147,36 @@
   <!-- Bootstrap: fetch tree.json → render widget -->
   <script type="text/babel" data-presets="react">
     (function bootstrap() {
-      const appShell  = document.getElementById('app-shell');
-      const loadCard  = document.getElementById('loading-card');
+      const appShell = document.getElementById('app-shell');
+      const loadCard = document.getElementById('loading-card');
 
       function showError(message) {
         loadCard.innerHTML = `
           <div class="shell-logo">ZA</div>
           <div class="shell-title">Zoho Analytics Navigator</div>
-          <div class="shell-error">⚠ ${message}</div>
+          <div class="shell-error">&#9888; ${message}</div>
           <button class="shell-retry" onclick="location.reload()">Retry</button>
         `;
       }
 
+      /* Use window.ZohoNavigator — set explicitly at the bottom of
+         ZohoNavigator.jsx so Babel eval-scope differences don't matter. */
+      const Navigator = window.ZohoNavigator;
+      if (typeof Navigator !== 'function') {
+        showError('ZohoNavigator failed to load. Check the browser console.');
+        return;
+      }
+
       fetch('tree.json')
         .then((res) => {
-          if (!res.ok) throw new Error(`HTTP ${res.status} loading tree.json`);
+          if (!res.ok) throw new Error('HTTP ' + res.status + ' loading tree.json');
           return res.json();
         })
         .then((treeData) => {
-          /* Swap the loading shell for the React widget */
           appShell.innerHTML = '';
-          appShell.style.display = 'block'; /* let body/styles.css centre it */
-
-          const root = ReactDOM.createRoot(appShell);
-          root.render(
-            React.createElement(ZohoNavigator, { treeData })
+          appShell.style.cssText = 'display:block;min-height:100vh;';
+          ReactDOM.createRoot(appShell).render(
+            React.createElement(Navigator, { treeData })
           );
         })
         .catch((err) => {
