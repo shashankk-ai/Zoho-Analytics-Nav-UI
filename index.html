@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zoho Analytics Navigator — SCM Dashboard for Scimplify" />
+  <title>Zoho Analytics Navigator</title>
+
+  <!-- Preconnect for CDN performance -->
+  <link rel="preconnect" href="https://unpkg.com" />
+
+  <!-- Widget stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!--
+    Page-level styles: centres the widget on large screens,
+    keeps the background neutral so the widget shadow reads well.
+  -->
+  <style>
+    /* Page chrome — separate from widget styles so styles.css stays portable */
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+    }
+
+    /* Loading / error states shown before React mounts */
+    #app-shell {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    .shell-card {
+      background: #fff;
+      border: 1px solid #E5E7EB;
+      border-radius: 16px;
+      padding: 32px 40px;
+      text-align: center;
+      max-width: 360px;
+      box-shadow: 0 4px 24px rgba(10,22,40,0.10);
+    }
+
+    .shell-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: #0D9488;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+      letter-spacing: 0.04em;
+    }
+
+    .shell-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #0A1628;
+      margin-bottom: 6px;
+    }
+
+    .shell-sub {
+      font-size: 13px;
+      color: #6B7280;
+      margin-bottom: 20px;
+    }
+
+    /* Spinner */
+    .shell-spinner {
+      width: 32px;
+      height: 32px;
+      border: 3px solid #E5E7EB;
+      border-top-color: #0D9488;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      margin: 0 auto;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Error state */
+    .shell-error {
+      color: #DC2626;
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    .shell-retry {
+      margin-top: 14px;
+      padding: 8px 18px;
+      background: #0A1628;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .shell-retry:hover { background: #112240; }
+
+    /* Dark mode for page chrome */
+    @media (prefers-color-scheme: dark) {
+      .shell-card {
+        background: #1E293B;
+        border-color: #334155;
+      }
+      .shell-title { color: #F1F5F9; }
+      .shell-sub   { color: #94A3B8; }
+      .shell-spinner { border-color: #334155; border-top-color: #0D9488; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Loading / error placeholder — replaced by React on mount -->
+  <div id="app-shell">
+    <div class="shell-card" id="loading-card">
+      <div class="shell-logo">ZA</div>
+      <div class="shell-title">Zoho Analytics Navigator</div>
+      <div class="shell-sub">Loading SCM Dashboard…</div>
+      <div class="shell-spinner" role="status" aria-label="Loading"></div>
+    </div>
+  </div>
+
+  <!-- React 18 (production UMD) -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+
+  <!-- Babel standalone for JSX transpilation (no build step needed) -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Click analytics module -->
+  <script src="analytics.js"></script>
+
+  <!-- ZohoNavigator component (Babel will transpile JSX) -->
+  <script type="text/babel" src="ZohoNavigator.jsx" data-presets="react"></script>
+
+  <!-- Bootstrap: fetch tree.json → render widget -->
+  <script type="text/babel" data-presets="react">
+    (function bootstrap() {
+      const appShell  = document.getElementById('app-shell');
+      const loadCard  = document.getElementById('loading-card');
+
+      function showError(message) {
+        loadCard.innerHTML = `
+          <div class="shell-logo">ZA</div>
+          <div class="shell-title">Zoho Analytics Navigator</div>
+          <div class="shell-error">⚠ ${message}</div>
+          <button class="shell-retry" onclick="location.reload()">Retry</button>
+        `;
+      }
+
+      fetch('tree.json')
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status} loading tree.json`);
+          return res.json();
+        })
+        .then((treeData) => {
+          /* Swap the loading shell for the React widget */
+          appShell.innerHTML = '';
+          appShell.style.display = 'block'; /* let body/styles.css centre it */
+
+          const root = ReactDOM.createRoot(appShell);
+          root.render(
+            React.createElement(ZohoNavigator, { treeData })
+          );
+        })
+        .catch((err) => {
+          console.error('[ZohoNavigator] Failed to load tree.json:', err);
+          showError('Could not load navigation data. ' + err.message);
+        });
+    })();
+  </script>
+</body>
+</html>
