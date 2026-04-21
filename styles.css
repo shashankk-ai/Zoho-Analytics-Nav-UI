@@ -1,0 +1,639 @@
+/* ============================================================
+   Zoho Analytics Navigator — styles.css
+   ============================================================ */
+
+/* ------------------------------------------------------------
+   CSS Custom Properties (Light mode defaults)
+   ------------------------------------------------------------ */
+:root {
+  /* Brand */
+  --zan-navy:           #0A1628;
+  --zan-navy-light:     #112240;
+  --zan-teal:           #0D9488;
+  --zan-blue:           #1A56A0;
+  --zan-blue-light:     #2563EB;
+
+  /* Chat surface */
+  --zan-bg:             #F3F4F6;
+  --zan-widget-bg:      #FFFFFF;
+  --zan-border:         #E5E7EB;
+
+  /* Bot bubble */
+  --zan-bot-bg:         #FFFFFF;
+  --zan-bot-text:       #111827;
+  --zan-bot-border:     #E5E7EB;
+
+  /* User bubble */
+  --zan-user-bg:        #1A56A0;
+  --zan-user-text:      #FFFFFF;
+
+  /* Menu button */
+  --zan-btn-bg:         #FFFFFF;
+  --zan-btn-bg-hover:   #F0F9FF;
+  --zan-btn-border:     #E5E7EB;
+  --zan-btn-border-hover: #1A56A0;
+  --zan-btn-text:       #111827;
+  --zan-btn-sub:        #6B7280;
+
+  /* Leaf card */
+  --zan-card-bg:        #F0FDF4;
+  --zan-card-border:    #86EFAC;
+  --zan-card-link:      #15803D;
+  --zan-card-link-hover:#166534;
+
+  /* Tag badges */
+  --zan-tag-bg:         #EFF6FF;
+  --zan-tag-text:       #1D4ED8;
+  --zan-tag-border:     #BFDBFE;
+
+  /* Back / controls */
+  --zan-back-bg:        transparent;
+  --zan-back-text:      #6B7280;
+  --zan-back-border:    #D1D5DB;
+  --zan-back-hover-bg:  #F9FAFB;
+
+  /* Start Over */
+  --zan-over-bg:        transparent;
+  --zan-over-text:      #DC2626;
+  --zan-over-border:    #FCA5A5;
+  --zan-over-hover-bg:  #FEF2F2;
+
+  /* Avatar */
+  --zan-avatar-bg:      #0D9488;
+  --zan-avatar-text:    #FFFFFF;
+
+  /* Header */
+  --zan-header-bg:      #0A1628;
+  --zan-header-text:    #FFFFFF;
+  --zan-header-sub:     #94A3B8;
+
+  /* Scroll */
+  --zan-scroll-thumb:   #CBD5E1;
+
+  /* Misc */
+  --zan-radius:         12px;
+  --zan-radius-sm:      8px;
+  --zan-radius-lg:      16px;
+  --zan-shadow:         0 4px 24px rgba(10, 22, 40, 0.10);
+  --zan-shadow-sm:      0 1px 4px rgba(10, 22, 40, 0.06);
+  --zan-font:           -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --zan-transition:     0.18s ease;
+}
+
+/* Dark mode overrides */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --zan-bg:             #0F172A;
+    --zan-widget-bg:      #1E293B;
+    --zan-border:         #334155;
+
+    --zan-bot-bg:         #1E293B;
+    --zan-bot-text:       #F1F5F9;
+    --zan-bot-border:     #334155;
+
+    --zan-user-bg:        #1D4ED8;
+    --zan-user-text:      #FFFFFF;
+
+    --zan-btn-bg:         #1E293B;
+    --zan-btn-bg-hover:   #0F3460;
+    --zan-btn-border:     #334155;
+    --zan-btn-border-hover: #60A5FA;
+    --zan-btn-text:       #F1F5F9;
+    --zan-btn-sub:        #94A3B8;
+
+    --zan-card-bg:        #052e16;
+    --zan-card-border:    #166534;
+    --zan-card-link:      #4ADE80;
+    --zan-card-link-hover:#86EFAC;
+
+    --zan-tag-bg:         #1E3A5F;
+    --zan-tag-text:       #93C5FD;
+    --zan-tag-border:     #1D4ED8;
+
+    --zan-back-text:      #94A3B8;
+    --zan-back-border:    #334155;
+    --zan-back-hover-bg:  #1E293B;
+
+    --zan-over-text:      #F87171;
+    --zan-over-border:    #7F1D1D;
+    --zan-over-hover-bg:  #1A0505;
+
+    --zan-scroll-thumb:   #334155;
+    --zan-header-sub:     #64748B;
+  }
+}
+
+/* ------------------------------------------------------------
+   Reset & Base
+   ------------------------------------------------------------ */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--zan-font);
+  background: var(--zan-bg);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* ------------------------------------------------------------
+   Widget Shell
+   ------------------------------------------------------------ */
+.zan-widget {
+  width: 100%;
+  max-width: 420px;
+  min-width: 320px;
+  background: var(--zan-widget-bg);
+  border-radius: var(--zan-radius-lg);
+  box-shadow: var(--zan-shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: min(680px, calc(100vh - 32px));
+  border: 1px solid var(--zan-border);
+}
+
+/* ------------------------------------------------------------
+   Header
+   ------------------------------------------------------------ */
+.zan-header {
+  background: var(--zan-header-bg);
+  color: var(--zan-header-text);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.zan-header-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: var(--zan-teal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+}
+
+.zan-header-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.zan-header-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--zan-header-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.zan-header-sub {
+  font-size: 11px;
+  color: var(--zan-header-sub);
+  margin-top: 1px;
+}
+
+.zan-header-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22C55E;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px rgba(34,197,94,0.25);
+}
+
+/* ------------------------------------------------------------
+   Chat Body
+   ------------------------------------------------------------ */
+.zan-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  scroll-behavior: smooth;
+}
+
+.zan-body::-webkit-scrollbar {
+  width: 4px;
+}
+.zan-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+.zan-body::-webkit-scrollbar-thumb {
+  background: var(--zan-scroll-thumb);
+  border-radius: 4px;
+}
+
+/* ------------------------------------------------------------
+   Animation — fade-in slide-up
+   ------------------------------------------------------------ */
+@keyframes zan-fadein {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.zan-animate {
+  animation: zan-fadein 0.3s ease both;
+}
+
+/* Stagger children inside an animated group */
+.zan-animate-group > * {
+  animation: zan-fadein 0.3s ease both;
+}
+.zan-animate-group > *:nth-child(1) { animation-delay: 0.00s; }
+.zan-animate-group > *:nth-child(2) { animation-delay: 0.05s; }
+.zan-animate-group > *:nth-child(3) { animation-delay: 0.10s; }
+.zan-animate-group > *:nth-child(4) { animation-delay: 0.15s; }
+.zan-animate-group > *:nth-child(5) { animation-delay: 0.20s; }
+.zan-animate-group > *:nth-child(6) { animation-delay: 0.25s; }
+.zan-animate-group > *:nth-child(7) { animation-delay: 0.30s; }
+.zan-animate-group > *:nth-child(8) { animation-delay: 0.35s; }
+
+/* ------------------------------------------------------------
+   Message Row
+   ------------------------------------------------------------ */
+.zan-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.zan-row--bot {
+  justify-content: flex-start;
+}
+
+.zan-row--user {
+  justify-content: flex-end;
+}
+
+/* ------------------------------------------------------------
+   Avatar
+   ------------------------------------------------------------ */
+.zan-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--zan-avatar-bg);
+  color: var(--zan-avatar-text);
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.03em;
+}
+
+/* ------------------------------------------------------------
+   Bot Bubble
+   ------------------------------------------------------------ */
+.zan-bubble--bot {
+  background: var(--zan-bot-bg);
+  color: var(--zan-bot-text);
+  border: 1px solid var(--zan-bot-border);
+  border-radius: var(--zan-radius) var(--zan-radius) var(--zan-radius) 4px;
+  padding: 10px 13px;
+  font-size: 13px;
+  line-height: 1.55;
+  max-width: calc(100% - 46px);
+  box-shadow: var(--zan-shadow-sm);
+}
+
+/* ------------------------------------------------------------
+   User Bubble
+   ------------------------------------------------------------ */
+.zan-bubble--user {
+  background: var(--zan-user-bg);
+  color: var(--zan-user-text);
+  border-radius: var(--zan-radius) var(--zan-radius) 4px var(--zan-radius);
+  padding: 9px 13px;
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 80%;
+  font-weight: 500;
+}
+
+/* ------------------------------------------------------------
+   Menu Options Block
+   ------------------------------------------------------------ */
+.zan-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  padding-left: 38px; /* align with bot bubble (avatar width + gap) */
+}
+
+.zan-menu-btn {
+  width: 100%;
+  background: var(--zan-btn-bg);
+  border: 1.5px solid var(--zan-btn-border);
+  border-radius: var(--zan-radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  cursor: pointer;
+  text-align: left;
+  transition:
+    background var(--zan-transition),
+    border-color var(--zan-transition),
+    box-shadow var(--zan-transition),
+    transform var(--zan-transition);
+  outline: none;
+}
+
+.zan-menu-btn:hover,
+.zan-menu-btn:focus-visible {
+  background: var(--zan-btn-bg-hover);
+  border-color: var(--zan-btn-border-hover);
+  box-shadow: 0 0 0 3px rgba(26, 86, 160, 0.12);
+  transform: translateY(-1px);
+}
+
+.zan-menu-btn:active {
+  transform: translateY(0);
+}
+
+/* Code icon pill */
+.zan-code-icon {
+  min-width: 36px;
+  height: 36px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+  text-transform: uppercase;
+}
+
+.zan-menu-label {
+  flex: 1;
+  min-width: 0;
+}
+
+.zan-menu-label-main {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--zan-btn-text);
+  line-height: 1.3;
+}
+
+.zan-menu-label-sub {
+  font-size: 11px;
+  color: var(--zan-btn-sub);
+  margin-top: 2px;
+  line-height: 1.3;
+}
+
+.zan-menu-chevron {
+  color: var(--zan-btn-sub);
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* ------------------------------------------------------------
+   Leaf Redirect Card
+   ------------------------------------------------------------ */
+.zan-leaf-card {
+  background: var(--zan-card-bg);
+  border: 1.5px solid var(--zan-card-border);
+  border-radius: var(--zan-radius);
+  padding: 14px 15px;
+  max-width: calc(100% - 46px);
+  box-shadow: var(--zan-shadow-sm);
+}
+
+.zan-leaf-eyebrow {
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #15803D;
+  margin-bottom: 6px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .zan-leaf-eyebrow { color: #4ADE80; }
+}
+
+.zan-leaf-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--zan-card-link);
+  text-decoration: none;
+  line-height: 1.4;
+  transition: color var(--zan-transition);
+}
+
+.zan-leaf-link:hover,
+.zan-leaf-link:focus-visible {
+  color: var(--zan-card-link-hover);
+  text-decoration: underline;
+  outline: none;
+}
+
+.zan-leaf-link-icon {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.zan-leaf-hint {
+  font-size: 11px;
+  color: var(--zan-btn-sub);
+  margin-top: 4px;
+}
+
+/* Tag badges */
+.zan-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.zan-tag {
+  background: var(--zan-tag-bg);
+  color: var(--zan-tag-text);
+  border: 1px solid var(--zan-tag-border);
+  border-radius: 20px;
+  padding: 2px 9px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* ------------------------------------------------------------
+   Footer / Control Buttons
+   ------------------------------------------------------------ */
+.zan-footer {
+  flex-shrink: 0;
+  padding: 10px 14px 14px;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid var(--zan-border);
+  background: var(--zan-widget-bg);
+}
+
+.zan-footer-btn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: var(--zan-radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background var(--zan-transition),
+    color var(--zan-transition),
+    border-color var(--zan-transition);
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.zan-footer-btn:focus-visible {
+  box-shadow: 0 0 0 3px rgba(26, 86, 160, 0.25);
+}
+
+/* Back button */
+.zan-btn-back {
+  background: var(--zan-back-bg);
+  color: var(--zan-back-text);
+  border: 1.5px solid var(--zan-back-border);
+}
+
+.zan-btn-back:hover {
+  background: var(--zan-back-hover-bg);
+  color: var(--zan-btn-text);
+}
+
+/* Start Over button */
+.zan-btn-over {
+  background: var(--zan-over-bg);
+  color: var(--zan-over-text);
+  border: 1.5px solid var(--zan-over-border);
+}
+
+.zan-btn-over:hover {
+  background: var(--zan-over-hover-bg);
+}
+
+/* ------------------------------------------------------------
+   Typing indicator (shown while tree resolves / animates)
+   ------------------------------------------------------------ */
+.zan-typing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 10px 13px;
+  background: var(--zan-bot-bg);
+  border: 1px solid var(--zan-bot-border);
+  border-radius: var(--zan-radius) var(--zan-radius) var(--zan-radius) 4px;
+  width: fit-content;
+}
+
+.zan-typing span {
+  width: 6px;
+  height: 6px;
+  background: var(--zan-btn-sub);
+  border-radius: 50%;
+  animation: zan-bounce 1.2s infinite;
+}
+.zan-typing span:nth-child(2) { animation-delay: 0.2s; }
+.zan-typing span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes zan-bounce {
+  0%, 80%, 100% { transform: scale(0.8); opacity: 0.4; }
+  40%            { transform: scale(1.1); opacity: 1;   }
+}
+
+/* ------------------------------------------------------------
+   Responsive
+   ------------------------------------------------------------ */
+
+/* Tablet / embed: let it fill a sidebar column */
+@media (min-width: 480px) {
+  .zan-widget {
+    height: min(720px, calc(100vh - 48px));
+  }
+}
+
+/* Desktop: optional slight shadow boost */
+@media (min-width: 768px) {
+  .zan-widget {
+    box-shadow: 0 8px 40px rgba(10, 22, 40, 0.15);
+  }
+}
+
+/* Very narrow phones: tighten spacing */
+@media (max-width: 380px) {
+  .zan-body {
+    padding: 12px 10px;
+  }
+  .zan-menu {
+    padding-left: 0;
+  }
+  .zan-header {
+    padding: 12px 14px;
+  }
+  .zan-footer {
+    padding: 8px 10px 12px;
+  }
+  .zan-code-icon {
+    min-width: 30px;
+    height: 30px;
+    font-size: 9px;
+  }
+}
+
+/* Full-page centering when body fills viewport */
+@media (min-width: 1440px) {
+  body {
+    padding: 32px;
+  }
+}
+
+/* High-contrast / reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .zan-animate,
+  .zan-animate-group > * {
+    animation: none;
+  }
+  .zan-menu-btn,
+  .zan-footer-btn,
+  .zan-leaf-link {
+    transition: none;
+  }
+}
