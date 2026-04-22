@@ -761,13 +761,10 @@ body {
 </head>
 <body>
   <div id="app"></div>
-
   <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
   <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
-
-  <script>
-/**
+  <script>/**
  * Zoho Analytics Navigator — Click Analytics
  *
  * Every navigation event calls track(). It:
@@ -841,11 +838,8 @@ const ZohoAnalytics = (() => {
 
 // Make available globally for inline script usage and for ZohoNavigator.jsx (via window)
 window.ZohoAnalytics = ZohoAnalytics;
-
-  </script>
-
-  <script>
-    window.__ZAN_TREE__ = {
+</script>
+  <script>window.__ZAN_TREE__ = {
   "root": {
     "bot": "Hey! I\u2019m the Zoho Analytics Navigator for Scimplify\u2019s SCM Dashboard. I\u2019ll help you find exactly the right report or chart \u2014 no searching, no guessing. What area are you looking into?",
     "options": [
@@ -1340,6 +1334,13 @@ window.ZohoAnalytics = ZohoAnalytics;
         "icon": "#B45309",
         "code": "L2",
         "next": "ia_b_prod"
+      },
+      {
+        "label": "BU wise ageing",
+        "sub": "Ageing inventory by business unit",
+        "icon": "#B45309",
+        "code": "BU",
+        "next": "ia_b_bu"
       }
     ]
   },
@@ -1962,10 +1963,18 @@ window.ZohoAnalytics = ZohoAnalytics;
       "R&D",
       "Summary"
     ]
+  },
+  "ia_b_bu": {
+    "bot": "BU Wise Ageing Inventory \u2014 ageing inventory value broken down by Business Unit.",
+    "link": "BU Wise Ageing Inventory",
+    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000010698137",
+    "tags": [
+      "Inventory Ageing",
+      "BU",
+      "Breakdown"
+    ]
   }
-};
-  </script>
-
+};</script>
   <script type="text/babel" data-presets="react">
 /**
  * ZohoNavigator.jsx
@@ -2339,7 +2348,6 @@ function ZohoNavigator({ treeData }) {
 if (typeof window !== 'undefined') {
   window.ZohoNavigator = ZohoNavigator;
 }
-
 
     ReactDOM.createRoot(document.getElementById('app'))
       .render(React.createElement(ZohoNavigator, { treeData: window.__ZAN_TREE__ }));

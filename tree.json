@@ -493,6 +493,13 @@
         "icon": "#B45309",
         "code": "L2",
         "next": "ia_b_prod"
+      },
+      {
+        "label": "BU wise ageing",
+        "sub": "Ageing inventory by business unit",
+        "icon": "#B45309",
+        "code": "BU",
+        "next": "ia_b_bu"
       }
     ]
   },
@@ -1114,6 +1121,16 @@
     "tags": [
       "R&D",
       "Summary"
+    ]
+  },
+  "ia_b_bu": {
+    "bot": "BU Wise Ageing Inventory \u2014 ageing inventory value broken down by Business Unit.",
+    "link": "BU Wise Ageing Inventory",
+    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000010698137",
+    "tags": [
+      "Inventory Ageing",
+      "BU",
+      "Breakdown"
     ]
   }
 }
