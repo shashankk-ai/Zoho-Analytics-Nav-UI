@@ -1,6 +1,6 @@
 {
   "root": {
-    "bot": "Hey! I’m the Zoho Analytics Navigator for Scimplify’s SCM Dashboard. I’ll help you find exactly the right report or chart — no searching, no guessing. What area are you looking into?",
+    "bot": "Hey! I\u2019m the Zoho Analytics Navigator for Scimplify\u2019s SCM Dashboard. I\u2019ll help you find exactly the right report or chart \u2014 no searching, no guessing. What area are you looking into?",
     "options": [
       {
         "label": "Open Purchase Orders",
@@ -61,29 +61,8 @@
     ]
   },
   "po": {
-    "bot": "Open Purchase Orders — this tab has 29 reports covering PO counts, values, ageing, vendor analysis, and more. What angle do you need?",
+    "bot": "Open Purchase Orders \u2014 this tab has 29 reports covering PO counts, values, ageing, vendor analysis, and more. What angle do you need?",
     "options": [
-      {
-        "label": "PO overview & counts",
-        "sub": "Total, new, open, import PO counts",
-        "icon": "#1A56A0",
-        "code": "PO1",
-        "next": "po_counts"
-      },
-      {
-        "label": "PO values",
-        "sub": "Overall, new, open, import PO values",
-        "icon": "#1A56A0",
-        "code": "PO2",
-        "next": "po_values"
-      },
-      {
-        "label": "High value & dimensions",
-        "sub": "POs > 50L, dimension missing",
-        "icon": "#1A56A0",
-        "code": "PO3",
-        "next": "po_high"
-      },
       {
         "label": "PO breakdown analysis",
         "sub": "By ageing, BU, location, month, payment terms",
@@ -97,234 +76,11 @@
         "icon": "#1A56A0",
         "code": "PO5",
         "next": "po_vendor"
-      },
-      {
-        "label": "Non-inventory POs",
-        "sub": "Non-inventory orders overview",
-        "icon": "#1A56A0",
-        "code": "PO6",
-        "next": "po_noninv"
-      },
-      {
-        "label": "Supplier open PO detail",
-        "sub": "Full supplier-level PO listing",
-        "icon": "#1A56A0",
-        "code": "PO7",
-        "next": "po_supplier_detail"
       }
-    ]
-  },
-  "po_counts": {
-    "bot": "PO count KPIs — pick the specific metric:",
-    "options": [
-      {
-        "label": "Total open purchase orders",
-        "sub": "Aggregate count of all open POs",
-        "icon": "#1A56A0",
-        "code": "K1",
-        "next": "po_counts_total"
-      },
-      {
-        "label": "New purchase orders",
-        "sub": "Recently created POs",
-        "icon": "#1A56A0",
-        "code": "K2",
-        "next": "po_counts_new"
-      },
-      {
-        "label": "Open purchase orders",
-        "sub": "Currently open POs (excl. new)",
-        "icon": "#1A56A0",
-        "code": "K3",
-        "next": "po_counts_open"
-      },
-      {
-        "label": "Import open purchase orders",
-        "sub": "Open POs for imported goods",
-        "icon": "#1A56A0",
-        "code": "K4",
-        "next": "po_counts_import"
-      }
-    ]
-  },
-  "po_counts_total": {
-    "bot": "Total Open Purchase Orders — shows the aggregate count of all purchase orders currently in open status.",
-    "link": "Total Open Purchase Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007778834",
-    "tags": [
-      "Purchase",
-      "KPI"
-    ]
-  },
-  "po_counts_new": {
-    "bot": "New Purchase Orders — POs recently created, before any fulfilment activity.",
-    "link": "New Purchase Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007778841",
-    "tags": [
-      "Purchase",
-      "KPI"
-    ]
-  },
-  "po_counts_open": {
-    "bot": "Open Purchase Orders — POs in active open status (excluding newly created).",
-    "link": "Open Purchase Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007778850",
-    "tags": [
-      "Purchase",
-      "KPI"
-    ]
-  },
-  "po_counts_import": {
-    "bot": "Import Open Purchase Orders — POs for imported/cross-border goods currently open.",
-    "link": "Import Open Purchase Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007781339",
-    "tags": [
-      "Purchase",
-      "Import"
-    ]
-  },
-  "po_values": {
-    "bot": "PO value reports — which value view?",
-    "options": [
-      {
-        "label": "Overall open PO value",
-        "sub": "Total value across all open POs",
-        "icon": "#1A56A0",
-        "code": "V1",
-        "next": "po_val_overall"
-      },
-      {
-        "label": "New purchase orders value",
-        "sub": "Value of newly created POs",
-        "icon": "#1A56A0",
-        "code": "V2",
-        "next": "po_val_new"
-      },
-      {
-        "label": "Open PO value",
-        "sub": "Value of currently open POs",
-        "icon": "#1A56A0",
-        "code": "V3",
-        "next": "po_val_open"
-      },
-      {
-        "label": "Import open PO value",
-        "sub": "Value of open import POs",
-        "icon": "#1A56A0",
-        "code": "V4",
-        "next": "po_val_import"
-      }
-    ]
-  },
-  "po_val_overall": {
-    "bot": "Overall Open PO Value — the total monetary value of all open purchase orders.",
-    "link": "Overall Open PO - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007778859",
-    "tags": [
-      "Purchase",
-      "Value"
-    ]
-  },
-  "po_val_new": {
-    "bot": "New Purchase Orders Value — monetary value of recently created POs.",
-    "link": "New Purchase Orders - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007780889",
-    "tags": [
-      "Purchase",
-      "Value"
-    ]
-  },
-  "po_val_open": {
-    "bot": "Open PO Value — monetary value of currently active open POs.",
-    "link": "Open PO - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007780878",
-    "tags": [
-      "Purchase",
-      "Value"
-    ]
-  },
-  "po_val_import": {
-    "bot": "Import Open PO Value — value of open import purchase orders.",
-    "link": "Import Open PO - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007781326",
-    "tags": [
-      "Purchase",
-      "Import",
-      "Value"
-    ]
-  },
-  "po_high": {
-    "bot": "High-value POs and data quality — which report?",
-    "options": [
-      {
-        "label": "Item count — open value > 50L",
-        "sub": "Count of PO items exceeding 50L value",
-        "icon": "#1A56A0",
-        "code": "H1",
-        "next": "po_high_count"
-      },
-      {
-        "label": "Open PO value > 50L",
-        "sub": "POs with value exceeding 50 Lakhs",
-        "icon": "#1A56A0",
-        "code": "H2",
-        "next": "po_high_value"
-      },
-      {
-        "label": "Dimension missing open POs",
-        "sub": "POs with missing data dimensions",
-        "icon": "#1A56A0",
-        "code": "H3",
-        "next": "po_high_dim"
-      },
-      {
-        "label": "Importing countries count",
-        "sub": "Unique count of importing countries",
-        "icon": "#1A56A0",
-        "code": "H4",
-        "next": "po_high_countries"
-      }
-    ]
-  },
-  "po_high_count": {
-    "bot": "Item Count with Open Value > 50L — number of PO line items where open value exceeds 50 Lakhs.",
-    "link": "Item Count - Open Value > 50 L",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007783873",
-    "tags": [
-      "Purchase",
-      "High Value"
-    ]
-  },
-  "po_high_value": {
-    "bot": "Open PO Value > 50L — detailed view of all POs exceeding 50 Lakhs in value.",
-    "link": "Open PO Value > 50L",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007785611",
-    "tags": [
-      "Purchase",
-      "High Value"
-    ]
-  },
-  "po_high_dim": {
-    "bot": "Dimension Missing Open POs — flags POs with incomplete or missing data dimensions. Useful for data quality audits.",
-    "link": "Dimension Missing Open PO's",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007785886",
-    "tags": [
-      "Purchase",
-      "Data Quality"
-    ]
-  },
-  "po_high_countries": {
-    "bot": "Importing Countries Unique Count — number of distinct countries from which imports are being sourced.",
-    "link": "Importing Countries Unique Count",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007783862",
-    "tags": [
-      "Purchase",
-      "Import",
-      "Geography"
     ]
   },
   "po_breakdown": {
-    "bot": "PO breakdown analysis — slice the data by:",
+    "bot": "PO breakdown analysis \u2014 slice the data by:",
     "options": [
       {
         "label": "Ageing wise open PO value",
@@ -371,7 +127,7 @@
     ]
   },
   "po_bd_ageing": {
-    "bot": "Ageing Wise Open PO Value — open PO values bucketed by how long they’ve been open.",
+    "bot": "Ageing Wise Open PO Value \u2014 open PO values bucketed by how long they\u2019ve been open.",
     "link": "Ageing Wise Open PO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007808844",
     "tags": [
@@ -380,7 +136,7 @@
     ]
   },
   "po_bd_location": {
-    "bot": "Storage Location Wise Open PO Value — open PO values split by the storage/warehouse location.",
+    "bot": "Storage Location Wise Open PO Value \u2014 open PO values split by the storage/warehouse location.",
     "link": "Storage Location Wise Open PO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007804738",
     "tags": [
@@ -389,7 +145,7 @@
     ]
   },
   "po_bd_month": {
-    "bot": "Month Wise Open PO Value — monthly trend of open PO values.",
+    "bot": "Month Wise Open PO Value \u2014 monthly trend of open PO values.",
     "link": "Month Wise Open PO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007808697",
     "tags": [
@@ -398,7 +154,7 @@
     ]
   },
   "po_bd_bu": {
-    "bot": "BU Wise Open PO Value — open PO values split by business vertical (Pharma, Agro, F&F etc.).",
+    "bot": "BU Wise Open PO Value \u2014 open PO values split by business vertical (Pharma, Agro, F&F etc.).",
     "link": "BU Wise Open PO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008289228",
     "tags": [
@@ -407,7 +163,7 @@
     ]
   },
   "po_bd_creator": {
-    "bot": "Creator Wise Open PO Value — which team members raised which PO values.",
+    "bot": "Creator Wise Open PO Value \u2014 which team members raised which PO values.",
     "link": "Creator Wise Open PO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007793063",
     "tags": [
@@ -416,7 +172,7 @@
     ]
   },
   "po_bd_payment": {
-    "bot": "Payment Term Wise Open PO Amount — open PO amounts categorised by payment terms (advance, credit days, etc.).",
+    "bot": "Payment Term Wise Open PO Amount \u2014 open PO amounts categorised by payment terms (advance, credit days, etc.).",
     "link": "Payment Term Wise Open PO Amount",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007837355",
     "tags": [
@@ -425,7 +181,7 @@
     ]
   },
   "po_vendor": {
-    "bot": "Vendor and product analysis — which cut?",
+    "bot": "Vendor and product analysis \u2014 which cut?",
     "options": [
       {
         "label": "Top 10 vendors by open PO value",
@@ -458,7 +214,7 @@
     ]
   },
   "po_vd_top_vendor": {
-    "bot": "Top 10 Open PO Value By Vendor — the ten vendors with the highest open PO values.",
+    "bot": "Top 10 Open PO Value By Vendor \u2014 the ten vendors with the highest open PO values.",
     "link": "Top 10 Open PO Value By Vendor Wise",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007788917",
     "tags": [
@@ -468,7 +224,7 @@
     ]
   },
   "po_vd_top_product": {
-    "bot": "Top 10 Open PO Value By Product — the ten products with the highest open PO values.",
+    "bot": "Top 10 Open PO Value By Product \u2014 the ten products with the highest open PO values.",
     "link": "Top 10 Open PO Value By Product Wise",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007791493",
     "tags": [
@@ -478,7 +234,7 @@
     ]
   },
   "po_vd_state": {
-    "bot": "Open PO Value By Vendor State (Domestic) — geographic distribution of PO values across Indian states.",
+    "bot": "Open PO Value By Vendor State (Domestic) \u2014 geographic distribution of PO values across Indian states.",
     "link": "Open PO Value By Vendor State - Domestic",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007788521",
     "tags": [
@@ -488,7 +244,7 @@
     ]
   },
   "po_vd_country": {
-    "bot": "Country Wise Open PO — open POs broken down by origin country.",
+    "bot": "Country Wise Open PO \u2014 open POs broken down by origin country.",
     "link": "Country Wise Open PO",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007788240",
     "tags": [
@@ -497,95 +253,9 @@
       "Import"
     ]
   },
-  "po_noninv": {
-    "bot": "Non-inventory purchase orders — these are POs for non-stock items (services, consumables etc.):",
-    "options": [
-      {
-        "label": "Non-inventory open PO count",
-        "sub": "Total, new, and open non-inv PO counts",
-        "icon": "#1A56A0",
-        "code": "N1",
-        "next": "po_ni_count"
-      },
-      {
-        "label": "Non-inventory open value",
-        "sub": "Total value of non-inv open POs",
-        "icon": "#1A56A0",
-        "code": "N2",
-        "next": "po_ni_value"
-      },
-      {
-        "label": "Non-inventory open PO overview",
-        "sub": "Detailed non-inv PO listing",
-        "icon": "#1A56A0",
-        "code": "N3",
-        "next": "po_ni_overview"
-      }
-    ]
-  },
-  "po_ni_count": {
-    "bot": "Non-Inventory Open PO Counts — KPI cards showing total, new, and open non-inventory purchase orders.",
-    "link": "Non Inventory Open PO",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007780900",
-    "tags": [
-      "Purchase",
-      "Non-Inventory"
-    ]
-  },
-  "po_ni_value": {
-    "bot": "Non-Inventory Open Value — total monetary value of non-inventory open POs.",
-    "link": "Non Inventory Open Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007787663",
-    "tags": [
-      "Purchase",
-      "Non-Inventory",
-      "Value"
-    ]
-  },
-  "po_ni_overview": {
-    "bot": "Non-Inventory Open PO Overview — detailed table listing all non-inventory open POs.",
-    "link": "Non Inventory Open PO - Overview",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007787885",
-    "tags": [
-      "Purchase",
-      "Non-Inventory",
-      "Detail"
-    ]
-  },
-  "po_supplier_detail": {
-    "bot": "Supplier Open PO — complete supplier-level view of all open purchase orders with values and details.",
-    "link": "Supplier Open PO",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007780840",
-    "tags": [
-      "Purchase",
-      "Supplier",
-      "Detail"
-    ]
-  },
   "so": {
-    "bot": "Open Sales Orders — 21 reports covering SO counts, values, ageing, customer/product analysis. What do you need?",
+    "bot": "Open Sales Orders \u2014 21 reports covering SO counts, values, ageing, customer/product analysis. What do you need?",
     "options": [
-      {
-        "label": "SO overview & counts",
-        "sub": "Total, new, open, export SO counts",
-        "icon": "#0D9488",
-        "code": "SO1",
-        "next": "so_counts"
-      },
-      {
-        "label": "SO values",
-        "sub": "Overall, new, open, export SO values",
-        "icon": "#0D9488",
-        "code": "SO2",
-        "next": "so_values"
-      },
-      {
-        "label": "High value & dimensions",
-        "sub": "SOs > 50L, dimension missing",
-        "icon": "#0D9488",
-        "code": "SO3",
-        "next": "so_high"
-      },
       {
         "label": "SO breakdown analysis",
         "sub": "By ageing, BU, location, month, payment terms",
@@ -602,217 +272,8 @@
       }
     ]
   },
-  "so_counts": {
-    "bot": "SO count KPIs:",
-    "options": [
-      {
-        "label": "Total open sales orders",
-        "sub": "Aggregate count of all open SOs",
-        "icon": "#0D9488",
-        "code": "K1",
-        "next": "so_c_total"
-      },
-      {
-        "label": "New sales orders",
-        "sub": "Recently created SOs",
-        "icon": "#0D9488",
-        "code": "K2",
-        "next": "so_c_new"
-      },
-      {
-        "label": "Open sales orders",
-        "sub": "Currently open SOs",
-        "icon": "#0D9488",
-        "code": "K3",
-        "next": "so_c_open"
-      },
-      {
-        "label": "Export open sales orders",
-        "sub": "Open SOs for export orders",
-        "icon": "#0D9488",
-        "code": "K4",
-        "next": "so_c_export"
-      }
-    ]
-  },
-  "so_c_total": {
-    "bot": "Total Open Sales Orders — aggregate count of all sales orders in open status.",
-    "link": "Total Open Sales Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852295",
-    "tags": [
-      "Sales",
-      "KPI"
-    ]
-  },
-  "so_c_new": {
-    "bot": "New Sales Orders — recently created sales orders.",
-    "link": "New Sales Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852302",
-    "tags": [
-      "Sales",
-      "KPI"
-    ]
-  },
-  "so_c_open": {
-    "bot": "Open Sales Orders — currently active open sales orders.",
-    "link": "Open Sales Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852311",
-    "tags": [
-      "Sales",
-      "KPI"
-    ]
-  },
-  "so_c_export": {
-    "bot": "Export Open Sales Orders — open SOs for cross-border/export orders.",
-    "link": "Export Open Sales Orders",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852441",
-    "tags": [
-      "Sales",
-      "Export"
-    ]
-  },
-  "so_values": {
-    "bot": "SO value reports:",
-    "options": [
-      {
-        "label": "Overall open SO value",
-        "sub": "Total value across all open SOs",
-        "icon": "#0D9488",
-        "code": "V1",
-        "next": "so_v_overall"
-      },
-      {
-        "label": "New sales orders value",
-        "sub": "Value of newly created SOs",
-        "icon": "#0D9488",
-        "code": "V2",
-        "next": "so_v_new"
-      },
-      {
-        "label": "Open sales orders value",
-        "sub": "Value of currently open SOs",
-        "icon": "#0D9488",
-        "code": "V3",
-        "next": "so_v_open"
-      },
-      {
-        "label": "Export open SO value",
-        "sub": "Value of open export SOs",
-        "icon": "#0D9488",
-        "code": "V4",
-        "next": "so_v_export"
-      }
-    ]
-  },
-  "so_v_overall": {
-    "bot": "Overall Open SO Value — total monetary value of all open sales orders.",
-    "link": "Overall Open SO - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852973",
-    "tags": [
-      "Sales",
-      "Value"
-    ]
-  },
-  "so_v_new": {
-    "bot": "New Sales Orders Value — monetary value of recently created SOs.",
-    "link": "New Sales Orders - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852980",
-    "tags": [
-      "Sales",
-      "Value"
-    ]
-  },
-  "so_v_open": {
-    "bot": "Open Sales Orders Value — monetary value of currently active open SOs.",
-    "link": "Open Sales Orders - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852989",
-    "tags": [
-      "Sales",
-      "Value"
-    ]
-  },
-  "so_v_export": {
-    "bot": "Export Open SO Value — value of open export sales orders.",
-    "link": "Export Open SO - Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007852998",
-    "tags": [
-      "Sales",
-      "Export",
-      "Value"
-    ]
-  },
-  "so_high": {
-    "bot": "High-value SOs and data quality:",
-    "options": [
-      {
-        "label": "Item count — open value > 50L",
-        "sub": "SO items exceeding 50L value",
-        "icon": "#0D9488",
-        "code": "H1",
-        "next": "so_h_count"
-      },
-      {
-        "label": "Open SO value > 50L",
-        "sub": "SOs with value exceeding 50 Lakhs",
-        "icon": "#0D9488",
-        "code": "H2",
-        "next": "so_h_value"
-      },
-      {
-        "label": "Dimension missing open SOs",
-        "sub": "SOs with missing data dimensions",
-        "icon": "#0D9488",
-        "code": "H3",
-        "next": "so_h_dim"
-      },
-      {
-        "label": "Exporting countries count",
-        "sub": "Unique count of export countries",
-        "icon": "#0D9488",
-        "code": "H4",
-        "next": "so_h_countries"
-      }
-    ]
-  },
-  "so_h_count": {
-    "bot": "Item Count with Open Value > 50L — number of SO line items where value exceeds 50 Lakhs.",
-    "link": "Item Count - Open Value > 50 L",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007853194",
-    "tags": [
-      "Sales",
-      "High Value"
-    ]
-  },
-  "so_h_value": {
-    "bot": "Open SO Value > 50L — all sales orders exceeding 50 Lakhs in value.",
-    "link": "Open SO Value > 50L",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007853458",
-    "tags": [
-      "Sales",
-      "High Value"
-    ]
-  },
-  "so_h_dim": {
-    "bot": "Dimension Missing Open SOs — flags SOs with incomplete data. Use for data quality audits.",
-    "link": "Dimension Missing Open SO's",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007853793",
-    "tags": [
-      "Sales",
-      "Data Quality"
-    ]
-  },
-  "so_h_countries": {
-    "bot": "Exporting Countries Unique Count — distinct countries to which exports are happening.",
-    "link": "Exporting Countries Unique Count",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007853802",
-    "tags": [
-      "Sales",
-      "Export",
-      "Geography"
-    ]
-  },
   "so_breakdown": {
-    "bot": "SO breakdown analysis — slice by:",
+    "bot": "SO breakdown analysis \u2014 slice by:",
     "options": [
       {
         "label": "Ageing wise open SO value",
@@ -852,7 +313,7 @@
     ]
   },
   "so_bd_ageing": {
-    "bot": "Ageing Wise Open SO Value — open SO values by ageing buckets.",
+    "bot": "Ageing Wise Open SO Value \u2014 open SO values by ageing buckets.",
     "link": "Ageing Wise Open SO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007853892",
     "tags": [
@@ -861,7 +322,7 @@
     ]
   },
   "so_bd_location": {
-    "bot": "Storage Location Wise Open SO Value — open SO values by storage location.",
+    "bot": "Storage Location Wise Open SO Value \u2014 open SO values by storage location.",
     "link": "Storage Location Wise Open SO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007853918",
     "tags": [
@@ -870,7 +331,7 @@
     ]
   },
   "so_bd_month": {
-    "bot": "Month Wise Open SO Value — monthly trend of open SO values.",
+    "bot": "Month Wise Open SO Value \u2014 monthly trend of open SO values.",
     "link": "Month Wise Open SO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007854020",
     "tags": [
@@ -879,7 +340,7 @@
     ]
   },
   "so_bd_bu": {
-    "bot": "BU Wise Open SO Value — open SO values by business vertical.",
+    "bot": "BU Wise Open SO Value \u2014 open SO values by business vertical.",
     "link": "BU Wise Open SO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007854327",
     "tags": [
@@ -888,7 +349,7 @@
     ]
   },
   "so_bd_payment": {
-    "bot": "Payment Term Wise Open SO Amount — open SO amounts by payment terms.",
+    "bot": "Payment Term Wise Open SO Amount \u2014 open SO amounts by payment terms.",
     "link": "Payment Term Wise Open SO Amount",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007866603",
     "tags": [
@@ -930,7 +391,7 @@
     ]
   },
   "so_cu_top": {
-    "bot": "Top 10 Customers By Open SO Value — the ten customers with the highest open SO values.",
+    "bot": "Top 10 Customers By Open SO Value \u2014 the ten customers with the highest open SO values.",
     "link": "Top 10 Customers By Open SO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007854493",
     "tags": [
@@ -940,7 +401,7 @@
     ]
   },
   "so_cu_prod": {
-    "bot": "Top 10 Products By Open SO Value — the ten products with the highest open SO values.",
+    "bot": "Top 10 Products By Open SO Value \u2014 the ten products with the highest open SO values.",
     "link": "Top 10 Products By Open SO Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007854688",
     "tags": [
@@ -950,7 +411,7 @@
     ]
   },
   "so_cu_state": {
-    "bot": "Open SO Value By Customer State (Domestic) — geographic distribution across Indian states.",
+    "bot": "Open SO Value By Customer State (Domestic) \u2014 geographic distribution across Indian states.",
     "link": "Open SO Value By Customer State - Domestic",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007854939",
     "tags": [
@@ -960,7 +421,7 @@
     ]
   },
   "so_cu_country": {
-    "bot": "Country Wise Open SO — open SOs by destination country.",
+    "bot": "Country Wise Open SO \u2014 open SOs by destination country.",
     "link": "Country Wise Open SO",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007856355",
     "tags": [
@@ -970,7 +431,7 @@
     ]
   },
   "inv_ageing": {
-    "bot": "Inventory Ageing — 19 reports covering stock value, ageing buckets, material types, and expiry. What do you need?",
+    "bot": "Inventory Ageing \u2014 19 reports covering stock value, ageing buckets, material types, and expiry. What do you need?",
     "options": [
       {
         "label": "Inventory value KPIs",
@@ -978,13 +439,6 @@
         "icon": "#B45309",
         "code": "A1",
         "next": "ia_kpi"
-      },
-      {
-        "label": "By material type",
-        "sub": "Raw, packing, finished, operational, testing, damaged",
-        "icon": "#B45309",
-        "code": "A2",
-        "next": "ia_material"
       },
       {
         "label": "Location & product breakdown",
@@ -1006,55 +460,6 @@
     "bot": "Inventory value by ageing bucket:",
     "options": [
       {
-        "label": "Total inventory value",
-        "sub": "Overall inventory value across all ages",
-        "icon": "#B45309",
-        "code": "K1",
-        "next": "ia_k_total"
-      },
-      {
-        "label": "0–30 days",
-        "sub": "Value of inventory aged 0-30 days",
-        "icon": "#B45309",
-        "code": "K2",
-        "next": "ia_k_30"
-      },
-      {
-        "label": "31–60 days",
-        "sub": "Value of inventory aged 31-60 days",
-        "icon": "#B45309",
-        "code": "K3",
-        "next": "ia_k_60"
-      },
-      {
-        "label": "61–90 days",
-        "sub": "Value of inventory aged 61-90 days",
-        "icon": "#B45309",
-        "code": "K4",
-        "next": "ia_k_90"
-      },
-      {
-        "label": "91–120 days",
-        "sub": "Value of inventory aged 91-120 days",
-        "icon": "#B45309",
-        "code": "K5",
-        "next": "ia_k_120"
-      },
-      {
-        "label": "> 120 days",
-        "sub": "Value of inventory aged over 120 days",
-        "icon": "#B45309",
-        "code": "K6",
-        "next": "ia_k_over120"
-      },
-      {
-        "label": "Excluding Agriserve & Agroking",
-        "sub": "Inventory value with specific exclusions",
-        "icon": "#B45309",
-        "code": "K7",
-        "next": "ia_k_excl"
-      },
-      {
         "label": "BU wise inventory value",
         "sub": "Value split by business vertical",
         "icon": "#B45309",
@@ -1063,179 +468,13 @@
       }
     ]
   },
-  "ia_k_total": {
-    "bot": "Total Inventory Value — overall inventory value across all ageing buckets.",
-    "link": "Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007960833",
-    "tags": [
-      "Inventory",
-      "KPI"
-    ]
-  },
-  "ia_k_30": {
-    "bot": "Inventory Value (0–30 Days) — value of stock aged within the last 30 days.",
-    "link": "Inventory Value (0-30 Days)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007960840",
-    "tags": [
-      "Inventory",
-      "0-30 Days"
-    ]
-  },
-  "ia_k_60": {
-    "bot": "Inventory Value (31–60 Days) — stock aged 31 to 60 days.",
-    "link": "Inventory Value (31-60 Days)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007960849",
-    "tags": [
-      "Inventory",
-      "31-60 Days"
-    ]
-  },
-  "ia_k_90": {
-    "bot": "Inventory Value (61–90 Days) — stock aged 61 to 90 days.",
-    "link": "Inventory Value (61-90 Days)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963189",
-    "tags": [
-      "Inventory",
-      "61-90 Days"
-    ]
-  },
-  "ia_k_120": {
-    "bot": "Inventory Value (91–120 Days) — stock aged 91 to 120 days.",
-    "link": "Inventory Value (91-120 Days)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963198",
-    "tags": [
-      "Inventory",
-      "91-120 Days"
-    ]
-  },
-  "ia_k_over120": {
-    "bot": "Inventory Value (>120 Days) — stock aged beyond 120 days. These are the highest risk items for dead stock.",
-    "link": "Inventory Value (>120 Days)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963207",
-    "tags": [
-      "Inventory",
-      ">120 Days",
-      "Risk"
-    ]
-  },
-  "ia_k_excl": {
-    "bot": "Inventory Value excluding Agriserve & Agroking — filtered view removing specific entities.",
-    "link": "Inventory Value (Exc Agriserve & Agroking)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000009725135",
-    "tags": [
-      "Inventory",
-      "Filtered"
-    ]
-  },
   "ia_k_bu": {
-    "bot": "BU Wise Inventory Value — inventory value split by business vertical.",
+    "bot": "BU Wise Inventory Value \u2014 inventory value split by business vertical.",
     "link": "BU Wise Inventory Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000009902645",
     "tags": [
       "Inventory",
       "BU"
-    ]
-  },
-  "ia_material": {
-    "bot": "Inventory by material type:",
-    "options": [
-      {
-        "label": "Operational inventory",
-        "sub": "Usable operational stock value",
-        "icon": "#B45309",
-        "code": "M1",
-        "next": "ia_m_ops"
-      },
-      {
-        "label": "Raw material",
-        "sub": "Raw material inventory value",
-        "icon": "#B45309",
-        "code": "M2",
-        "next": "ia_m_raw"
-      },
-      {
-        "label": "Packing material",
-        "sub": "Packing material inventory value",
-        "icon": "#B45309",
-        "code": "M3",
-        "next": "ia_m_pack"
-      },
-      {
-        "label": "Finished goods",
-        "sub": "Finished goods inventory value",
-        "icon": "#B45309",
-        "code": "M4",
-        "next": "ia_m_fg"
-      },
-      {
-        "label": "Under testing",
-        "sub": "Stock currently in QC testing",
-        "icon": "#B45309",
-        "code": "M5",
-        "next": "ia_m_test"
-      },
-      {
-        "label": "Failed / damaged / rejected",
-        "sub": "Non-usable stock value",
-        "icon": "#B45309",
-        "code": "M6",
-        "next": "ia_m_fail"
-      }
-    ]
-  },
-  "ia_m_ops": {
-    "bot": "Operational Inventory Value — total value of usable operational stock.",
-    "link": "Operational Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963992",
-    "tags": [
-      "Inventory",
-      "Operational"
-    ]
-  },
-  "ia_m_raw": {
-    "bot": "Raw Material Inventory Value — value of raw materials in stock.",
-    "link": "Raw Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963494",
-    "tags": [
-      "Inventory",
-      "Raw Material"
-    ]
-  },
-  "ia_m_pack": {
-    "bot": "Packing Material Inventory Value — value of packing materials.",
-    "link": "Packing Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963503",
-    "tags": [
-      "Inventory",
-      "Packing"
-    ]
-  },
-  "ia_m_fg": {
-    "bot": "Finished Goods Inventory Value — value of finished goods in stock.",
-    "link": "Finished Goods Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007963512",
-    "tags": [
-      "Inventory",
-      "Finished Goods"
-    ]
-  },
-  "ia_m_test": {
-    "bot": "Under Testing Inventory Value — stock currently undergoing quality testing.",
-    "link": "Under Testing Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007964001",
-    "tags": [
-      "Inventory",
-      "Quality"
-    ]
-  },
-  "ia_m_fail": {
-    "bot": "Failed/Damaged/Rejected Inventory Value — non-usable stock requiring disposal or rework.",
-    "link": "Failed/Damaged/Rejected Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007964010",
-    "tags": [
-      "Inventory",
-      "Damaged",
-      "Risk"
     ]
   },
   "ia_breakdown": {
@@ -1258,7 +497,7 @@
     ]
   },
   "ia_b_loc": {
-    "bot": "Location Wise Ageing Inventory Value — ageing breakdown by warehouse location.",
+    "bot": "Location Wise Ageing Inventory Value \u2014 ageing breakdown by warehouse location.",
     "link": "Location Wise Ageing Inventory Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007965209",
     "tags": [
@@ -1268,7 +507,7 @@
     ]
   },
   "ia_b_prod": {
-    "bot": "Product Wise Ageing Inventory Value — ageing breakdown by individual product.",
+    "bot": "Product Wise Ageing Inventory Value \u2014 ageing breakdown by individual product.",
     "link": "Product Wise Ageing Inventory Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007965261",
     "tags": [
@@ -1304,7 +543,7 @@
     ]
   },
   "ia_s_report": {
-    "bot": "Ageing Report By Quantity & Value — comprehensive ageing report showing both quantities and values.",
+    "bot": "Ageing Report By Quantity & Value \u2014 comprehensive ageing report showing both quantities and values.",
     "link": "Ageing Report By Quantity & Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007965585",
     "tags": [
@@ -1314,7 +553,7 @@
     ]
   },
   "ia_s_summary": {
-    "bot": "Inventory Ageing Summary — summary table of all inventory ageing data.",
+    "bot": "Inventory Ageing Summary \u2014 summary table of all inventory ageing data.",
     "link": "Inventory Ageing Summary",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007988177",
     "tags": [
@@ -1323,7 +562,7 @@
     ]
   },
   "ia_s_expiry": {
-    "bot": "Expiry Report — items approaching or past their expiry date. Critical for compliance and write-off planning.",
+    "bot": "Expiry Report \u2014 items approaching or past their expiry date. Critical for compliance and write-off planning.",
     "link": "Expiry Report",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000007991351",
     "tags": [
@@ -1333,7 +572,7 @@
     ]
   },
   "wh": {
-    "bot": "Warehouse Inventory — 14 reports on current stock by warehouse. What do you need?",
+    "bot": "Warehouse Inventory \u2014 14 reports on current stock by warehouse. What do you need?",
     "options": [
       {
         "label": "WH overview KPIs",
@@ -1341,13 +580,6 @@
         "icon": "#15803D",
         "code": "W1",
         "next": "wh_kpi"
-      },
-      {
-        "label": "By material type",
-        "sub": "Raw, packing, finished, operational, testing, damaged",
-        "icon": "#15803D",
-        "code": "W2",
-        "next": "wh_material"
       },
       {
         "label": "Location & product breakdown",
@@ -1362,27 +594,6 @@
     "bot": "Warehouse overview KPIs:",
     "options": [
       {
-        "label": "Inventory value",
-        "sub": "Total warehouse inventory value",
-        "icon": "#15803D",
-        "code": "K1",
-        "next": "wh_k_value"
-      },
-      {
-        "label": "Total warehouses",
-        "sub": "Number of active warehouses",
-        "icon": "#15803D",
-        "code": "K2",
-        "next": "wh_k_wh"
-      },
-      {
-        "label": "Total products",
-        "sub": "Number of products in stock",
-        "icon": "#15803D",
-        "code": "K3",
-        "next": "wh_k_prod"
-      },
-      {
         "label": "BU wise inventory value",
         "sub": "Value by business vertical",
         "icon": "#15803D",
@@ -1391,141 +602,13 @@
       }
     ]
   },
-  "wh_k_value": {
-    "bot": "Inventory Value — total monetary value of all warehouse inventory.",
-    "link": "Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115070",
-    "tags": [
-      "Warehouse",
-      "KPI"
-    ]
-  },
-  "wh_k_wh": {
-    "bot": "Total Warehouses — count of active warehouse locations.",
-    "link": "Total Warehouses",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008117533",
-    "tags": [
-      "Warehouse",
-      "KPI"
-    ]
-  },
-  "wh_k_prod": {
-    "bot": "Total Products — count of distinct products currently held in warehouses.",
-    "link": "Total Products",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008117778",
-    "tags": [
-      "Warehouse",
-      "KPI"
-    ]
-  },
   "wh_k_bu": {
-    "bot": "BU Wise Inventory Value — warehouse inventory split by business vertical.",
+    "bot": "BU Wise Inventory Value \u2014 warehouse inventory split by business vertical.",
     "link": "BU Wise Inventory Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000009902645",
     "tags": [
       "Warehouse",
       "BU"
-    ]
-  },
-  "wh_material": {
-    "bot": "Warehouse stock by material type:",
-    "options": [
-      {
-        "label": "Raw material",
-        "sub": "Raw material inventory value",
-        "icon": "#15803D",
-        "code": "M1",
-        "next": "wh_m_raw"
-      },
-      {
-        "label": "Packing material",
-        "sub": "Packing material inventory value",
-        "icon": "#15803D",
-        "code": "M2",
-        "next": "wh_m_pack"
-      },
-      {
-        "label": "Finished goods",
-        "sub": "Finished goods inventory value",
-        "icon": "#15803D",
-        "code": "M3",
-        "next": "wh_m_fg"
-      },
-      {
-        "label": "Operational inventory",
-        "sub": "Usable operational stock",
-        "icon": "#15803D",
-        "code": "M4",
-        "next": "wh_m_ops"
-      },
-      {
-        "label": "Under testing",
-        "sub": "Stock in QC testing",
-        "icon": "#15803D",
-        "code": "M5",
-        "next": "wh_m_test"
-      },
-      {
-        "label": "Failed / damaged / rejected",
-        "sub": "Non-usable stock",
-        "icon": "#15803D",
-        "code": "M6",
-        "next": "wh_m_fail"
-      }
-    ]
-  },
-  "wh_m_raw": {
-    "bot": "Raw Material Inventory Value (Warehouse) — raw materials in warehouse stock.",
-    "link": "Raw Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115122",
-    "tags": [
-      "Warehouse",
-      "Raw Material"
-    ]
-  },
-  "wh_m_pack": {
-    "bot": "Packing Material Inventory Value (Warehouse).",
-    "link": "Packing Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115131",
-    "tags": [
-      "Warehouse",
-      "Packing"
-    ]
-  },
-  "wh_m_fg": {
-    "bot": "Finished Goods Inventory Value (Warehouse).",
-    "link": "Finished Goods Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115140",
-    "tags": [
-      "Warehouse",
-      "Finished Goods"
-    ]
-  },
-  "wh_m_ops": {
-    "bot": "Operational Inventory Value (Warehouse).",
-    "link": "Operational Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115149",
-    "tags": [
-      "Warehouse",
-      "Operational"
-    ]
-  },
-  "wh_m_test": {
-    "bot": "Under Testing Inventory Value (Warehouse).",
-    "link": "Under Testing Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115158",
-    "tags": [
-      "Warehouse",
-      "Quality"
-    ]
-  },
-  "wh_m_fail": {
-    "bot": "Failed/Damaged/Rejected Inventory Value (Warehouse).",
-    "link": "Failed/Damaged/Rejected Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008115167",
-    "tags": [
-      "Warehouse",
-      "Damaged"
     ]
   },
   "wh_breakdown": {
@@ -1562,7 +645,7 @@
     ]
   },
   "wh_b_loc": {
-    "bot": "Location Wise Inventory Value — stock values broken down by warehouse location.",
+    "bot": "Location Wise Inventory Value \u2014 stock values broken down by warehouse location.",
     "link": "Location Wise Inventory Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008120164",
     "tags": [
@@ -1571,7 +654,7 @@
     ]
   },
   "wh_b_prod": {
-    "bot": "Product Wise Inventory Value — stock values by individual product.",
+    "bot": "Product Wise Inventory Value \u2014 stock values by individual product.",
     "link": "Product Wise Inventory Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008121158",
     "tags": [
@@ -1580,7 +663,7 @@
     ]
   },
   "wh_b_uom": {
-    "bot": "Stock UOM Wise Quantity & Value — inventory by unit of measure.",
+    "bot": "Stock UOM Wise Quantity & Value \u2014 inventory by unit of measure.",
     "link": "Stockuom Wise Quantity & Value",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008121365",
     "tags": [
@@ -1589,7 +672,7 @@
     ]
   },
   "wh_b_summary": {
-    "bot": "Inventory Summary — full summary table of all warehouse inventory.",
+    "bot": "Inventory Summary \u2014 full summary table of all warehouse inventory.",
     "link": "Inventory Summary",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008121491",
     "tags": [
@@ -1598,7 +681,7 @@
     ]
   },
   "job_work": {
-    "bot": "Job Work Inventory — stock held at job work (third-party processing) locations. What do you need?",
+    "bot": "Job Work Inventory \u2014 stock held at job work (third-party processing) locations. What do you need?",
     "options": [
       {
         "label": "JW overview KPIs",
@@ -1606,13 +689,6 @@
         "icon": "#4B3B8C",
         "code": "J1",
         "next": "jw_kpi"
-      },
-      {
-        "label": "By material type",
-        "sub": "Raw, packing, finished, operational, testing, damaged",
-        "icon": "#4B3B8C",
-        "code": "J2",
-        "next": "jw_material"
       },
       {
         "label": "Location & product breakdown",
@@ -1627,60 +703,12 @@
     "bot": "Job Work overview:",
     "options": [
       {
-        "label": "Inventory value",
-        "sub": "Total job work inventory value",
-        "icon": "#4B3B8C",
-        "code": "K1",
-        "next": "jw_k_val"
-      },
-      {
-        "label": "Total inventory locations",
-        "sub": "Job work location count",
-        "icon": "#4B3B8C",
-        "code": "K2",
-        "next": "jw_k_loc"
-      },
-      {
-        "label": "Total products",
-        "sub": "Products at job work",
-        "icon": "#4B3B8C",
-        "code": "K3",
-        "next": "jw_k_prod"
-      },
-      {
         "label": "BU wise inventory value",
         "sub": "By business vertical",
         "icon": "#4B3B8C",
         "code": "K4",
         "next": "jw_k_bu"
       }
-    ]
-  },
-  "jw_k_val": {
-    "bot": "Job Work Inventory Value — total value of inventory at job work locations.",
-    "link": "Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122216",
-    "tags": [
-      "Job Work",
-      "KPI"
-    ]
-  },
-  "jw_k_loc": {
-    "bot": "Total Inventory Locations (Job Work) — number of job work locations holding stock.",
-    "link": "Total Inventory Locations",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122223",
-    "tags": [
-      "Job Work",
-      "KPI"
-    ]
-  },
-  "jw_k_prod": {
-    "bot": "Total Products (Job Work) — distinct products at job work locations.",
-    "link": "Total Products",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122230",
-    "tags": [
-      "Job Work",
-      "KPI"
     ]
   },
   "jw_k_bu": {
@@ -1690,107 +718,6 @@
     "tags": [
       "Job Work",
       "BU"
-    ]
-  },
-  "jw_material": {
-    "bot": "Job Work stock by material type:",
-    "options": [
-      {
-        "label": "Raw material",
-        "sub": "Raw materials at job work",
-        "icon": "#4B3B8C",
-        "code": "M1",
-        "next": "jw_m_raw"
-      },
-      {
-        "label": "Packing material",
-        "sub": "Packing materials at job work",
-        "icon": "#4B3B8C",
-        "code": "M2",
-        "next": "jw_m_pack"
-      },
-      {
-        "label": "Finished goods",
-        "sub": "Finished goods at job work",
-        "icon": "#4B3B8C",
-        "code": "M3",
-        "next": "jw_m_fg"
-      },
-      {
-        "label": "Operational",
-        "sub": "Operational stock at job work",
-        "icon": "#4B3B8C",
-        "code": "M4",
-        "next": "jw_m_ops"
-      },
-      {
-        "label": "Under testing",
-        "sub": "Testing stock at job work",
-        "icon": "#4B3B8C",
-        "code": "M5",
-        "next": "jw_m_test"
-      },
-      {
-        "label": "Failed / damaged / rejected",
-        "sub": "Non-usable stock at job work",
-        "icon": "#4B3B8C",
-        "code": "M6",
-        "next": "jw_m_fail"
-      }
-    ]
-  },
-  "jw_m_raw": {
-    "bot": "Raw Material Inventory Value (Job Work).",
-    "link": "Raw Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122237",
-    "tags": [
-      "Job Work",
-      "Raw Material"
-    ]
-  },
-  "jw_m_pack": {
-    "bot": "Packing Material Inventory Value (Job Work).",
-    "link": "Packing Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122246",
-    "tags": [
-      "Job Work",
-      "Packing"
-    ]
-  },
-  "jw_m_fg": {
-    "bot": "Finished Goods Inventory Value (Job Work).",
-    "link": "Finished Goods Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122255",
-    "tags": [
-      "Job Work",
-      "Finished Goods"
-    ]
-  },
-  "jw_m_ops": {
-    "bot": "Operational Inventory Value (Job Work).",
-    "link": "Operational Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122264",
-    "tags": [
-      "Job Work",
-      "Operational"
-    ]
-  },
-  "jw_m_test": {
-    "bot": "Under Testing Inventory Value (Job Work).",
-    "link": "Under Testing Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122273",
-    "tags": [
-      "Job Work",
-      "Quality"
-    ]
-  },
-  "jw_m_fail": {
-    "bot": "Failed/Damaged/Rejected (Job Work).",
-    "link": "Failed/Damaged/Rejected Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008122282",
-    "tags": [
-      "Job Work",
-      "Damaged"
     ]
   },
   "jw_breakdown": {
@@ -1854,7 +781,7 @@
     ]
   },
   "jw_b_summary": {
-    "bot": "Inventory Summary (Job Work) — full summary table.",
+    "bot": "Inventory Summary (Job Work) \u2014 full summary table.",
     "link": "Inventory Summary",
     "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008121491",
     "tags": [
@@ -1863,7 +790,7 @@
     ]
   },
   "intransit": {
-    "bot": "Intransit Inventory — goods currently in transit between locations. What do you need?",
+    "bot": "Intransit Inventory \u2014 goods currently in transit between locations. What do you need?",
     "options": [
       {
         "label": "Intransit overview KPIs",
@@ -1871,13 +798,6 @@
         "icon": "#C8A028",
         "code": "T1",
         "next": "it_kpi"
-      },
-      {
-        "label": "By material type",
-        "sub": "Raw, packing, finished, operational, testing, damaged",
-        "icon": "#C8A028",
-        "code": "T2",
-        "next": "it_material"
       },
       {
         "label": "Location & product breakdown",
@@ -1892,60 +812,12 @@
     "bot": "Intransit overview:",
     "options": [
       {
-        "label": "Inventory value",
-        "sub": "Total intransit inventory value",
-        "icon": "#C8A028",
-        "code": "K1",
-        "next": "it_k_val"
-      },
-      {
-        "label": "Total inventory locations",
-        "sub": "Intransit location count",
-        "icon": "#C8A028",
-        "code": "K2",
-        "next": "it_k_loc"
-      },
-      {
-        "label": "Total products",
-        "sub": "Products in transit",
-        "icon": "#C8A028",
-        "code": "K3",
-        "next": "it_k_prod"
-      },
-      {
         "label": "BU wise inventory value",
         "sub": "By business vertical",
         "icon": "#C8A028",
         "code": "K4",
         "next": "it_k_bu"
       }
-    ]
-  },
-  "it_k_val": {
-    "bot": "Intransit Inventory Value — total value of goods in transit.",
-    "link": "Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123644",
-    "tags": [
-      "Intransit",
-      "KPI"
-    ]
-  },
-  "it_k_loc": {
-    "bot": "Total Inventory Locations (Intransit).",
-    "link": "Total Inventory Locations",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123651",
-    "tags": [
-      "Intransit",
-      "KPI"
-    ]
-  },
-  "it_k_prod": {
-    "bot": "Total Products (Intransit).",
-    "link": "Total Products",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123658",
-    "tags": [
-      "Intransit",
-      "KPI"
     ]
   },
   "it_k_bu": {
@@ -1955,107 +827,6 @@
     "tags": [
       "Intransit",
       "BU"
-    ]
-  },
-  "it_material": {
-    "bot": "Intransit stock by material type:",
-    "options": [
-      {
-        "label": "Raw material",
-        "sub": "Raw materials in transit",
-        "icon": "#C8A028",
-        "code": "M1",
-        "next": "it_m_raw"
-      },
-      {
-        "label": "Packing material",
-        "sub": "Packing materials in transit",
-        "icon": "#C8A028",
-        "code": "M2",
-        "next": "it_m_pack"
-      },
-      {
-        "label": "Finished goods",
-        "sub": "Finished goods in transit",
-        "icon": "#C8A028",
-        "code": "M3",
-        "next": "it_m_fg"
-      },
-      {
-        "label": "Operational",
-        "sub": "Operational stock in transit",
-        "icon": "#C8A028",
-        "code": "M4",
-        "next": "it_m_ops"
-      },
-      {
-        "label": "Under testing",
-        "sub": "Testing stock in transit",
-        "icon": "#C8A028",
-        "code": "M5",
-        "next": "it_m_test"
-      },
-      {
-        "label": "Failed / damaged / rejected",
-        "sub": "Non-usable stock in transit",
-        "icon": "#C8A028",
-        "code": "M6",
-        "next": "it_m_fail"
-      }
-    ]
-  },
-  "it_m_raw": {
-    "bot": "Raw Material Inventory Value (Intransit).",
-    "link": "Raw Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123665",
-    "tags": [
-      "Intransit",
-      "Raw Material"
-    ]
-  },
-  "it_m_pack": {
-    "bot": "Packing Material Inventory Value (Intransit).",
-    "link": "Packing Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123674",
-    "tags": [
-      "Intransit",
-      "Packing"
-    ]
-  },
-  "it_m_fg": {
-    "bot": "Finished Goods Inventory Value (Intransit).",
-    "link": "Finished Goods Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123683",
-    "tags": [
-      "Intransit",
-      "Finished Goods"
-    ]
-  },
-  "it_m_ops": {
-    "bot": "Operational Inventory Value (Intransit).",
-    "link": "Operational Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123692",
-    "tags": [
-      "Intransit",
-      "Operational"
-    ]
-  },
-  "it_m_test": {
-    "bot": "Under Testing Inventory Value (Intransit).",
-    "link": "Under Testing Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123701",
-    "tags": [
-      "Intransit",
-      "Quality"
-    ]
-  },
-  "it_m_fail": {
-    "bot": "Failed/Damaged/Rejected (Intransit).",
-    "link": "Failed/Damaged/Rejected Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123710",
-    "tags": [
-      "Intransit",
-      "Damaged"
     ]
   },
   "it_breakdown": {
@@ -2128,7 +899,7 @@
     ]
   },
   "customs": {
-    "bot": "Under Custom Clearance — inventory stuck in import customs. What do you need?",
+    "bot": "Under Custom Clearance \u2014 inventory stuck in import customs. What do you need?",
     "options": [
       {
         "label": "Customs overview KPIs",
@@ -2136,13 +907,6 @@
         "icon": "#991B1B",
         "code": "C1",
         "next": "cc_kpi"
-      },
-      {
-        "label": "By material type",
-        "sub": "Raw, packing, finished, operational, testing, damaged",
-        "icon": "#991B1B",
-        "code": "C2",
-        "next": "cc_material"
       },
       {
         "label": "Location & product breakdown",
@@ -2157,60 +921,12 @@
     "bot": "Custom clearance overview:",
     "options": [
       {
-        "label": "Total inventory value (KPI 1)",
-        "sub": "Primary inventory value metric",
-        "icon": "#991B1B",
-        "code": "K1",
-        "next": "cc_k_val1"
-      },
-      {
-        "label": "Total inventory value (KPI 2)",
-        "sub": "Secondary inventory value metric",
-        "icon": "#991B1B",
-        "code": "K2",
-        "next": "cc_k_val2"
-      },
-      {
-        "label": "Total products",
-        "sub": "Products under customs",
-        "icon": "#991B1B",
-        "code": "K3",
-        "next": "cc_k_prod"
-      },
-      {
         "label": "BU wise inventory value",
         "sub": "By business vertical",
         "icon": "#991B1B",
         "code": "K4",
         "next": "cc_k_bu"
       }
-    ]
-  },
-  "cc_k_val1": {
-    "bot": "Total Inventory Value (KPI 1) — primary value of goods under custom clearance.",
-    "link": "Total Inventory Value (KPI 1)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124668",
-    "tags": [
-      "Customs",
-      "KPI"
-    ]
-  },
-  "cc_k_val2": {
-    "bot": "Total Inventory Value (KPI 2) — secondary value metric for customs inventory.",
-    "link": "Total Inventory Value (KPI 2)",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124675",
-    "tags": [
-      "Customs",
-      "KPI"
-    ]
-  },
-  "cc_k_prod": {
-    "bot": "Total Products under Custom Clearance.",
-    "link": "Total Products",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124682",
-    "tags": [
-      "Customs",
-      "KPI"
     ]
   },
   "cc_k_bu": {
@@ -2220,107 +936,6 @@
     "tags": [
       "Customs",
       "BU"
-    ]
-  },
-  "cc_material": {
-    "bot": "Customs stock by material type:",
-    "options": [
-      {
-        "label": "Raw material",
-        "sub": "Raw materials in customs",
-        "icon": "#991B1B",
-        "code": "M1",
-        "next": "cc_m_raw"
-      },
-      {
-        "label": "Packing material",
-        "sub": "Packing materials in customs",
-        "icon": "#991B1B",
-        "code": "M2",
-        "next": "cc_m_pack"
-      },
-      {
-        "label": "Finished goods",
-        "sub": "Finished goods in customs",
-        "icon": "#991B1B",
-        "code": "M3",
-        "next": "cc_m_fg"
-      },
-      {
-        "label": "Operational",
-        "sub": "Operational stock in customs",
-        "icon": "#991B1B",
-        "code": "M4",
-        "next": "cc_m_ops"
-      },
-      {
-        "label": "Under testing",
-        "sub": "Testing stock in customs",
-        "icon": "#991B1B",
-        "code": "M5",
-        "next": "cc_m_test"
-      },
-      {
-        "label": "Failed / damaged / rejected",
-        "sub": "Non-usable stock in customs",
-        "icon": "#991B1B",
-        "code": "M6",
-        "next": "cc_m_fail"
-      }
-    ]
-  },
-  "cc_m_raw": {
-    "bot": "Raw Material Inventory Value (Customs).",
-    "link": "Raw Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124689",
-    "tags": [
-      "Customs",
-      "Raw Material"
-    ]
-  },
-  "cc_m_pack": {
-    "bot": "Packing Material Inventory Value (Customs).",
-    "link": "Packing Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124698",
-    "tags": [
-      "Customs",
-      "Packing"
-    ]
-  },
-  "cc_m_fg": {
-    "bot": "Finished Goods Inventory Value (Customs).",
-    "link": "Finished Goods Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124707",
-    "tags": [
-      "Customs",
-      "Finished Goods"
-    ]
-  },
-  "cc_m_ops": {
-    "bot": "Operational Inventory Value (Customs).",
-    "link": "Operational Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124716",
-    "tags": [
-      "Customs",
-      "Operational"
-    ]
-  },
-  "cc_m_test": {
-    "bot": "Under Testing Inventory Value (Customs).",
-    "link": "Under Testing Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124725",
-    "tags": [
-      "Customs",
-      "Quality"
-    ]
-  },
-  "cc_m_fail": {
-    "bot": "Failed/Damaged/Rejected (Customs).",
-    "link": "Failed/Damaged/Rejected Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008124734",
-    "tags": [
-      "Customs",
-      "Damaged"
     ]
   },
   "cc_breakdown": {
@@ -2393,7 +1008,7 @@
     ]
   },
   "rnd": {
-    "bot": "R & D Inventory — research and development stock. What do you need?",
+    "bot": "R & D Inventory \u2014 research and development stock. What do you need?",
     "options": [
       {
         "label": "R&D overview KPIs",
@@ -2401,13 +1016,6 @@
         "icon": "#534AB7",
         "code": "R1",
         "next": "rd_kpi"
-      },
-      {
-        "label": "By material type",
-        "sub": "Raw, packing, finished, operational, testing, damaged",
-        "icon": "#534AB7",
-        "code": "R2",
-        "next": "rd_material"
       },
       {
         "label": "Location & product breakdown",
@@ -2422,60 +1030,12 @@
     "bot": "R&D overview:",
     "options": [
       {
-        "label": "Total inventory value",
-        "sub": "Total R&D inventory value",
-        "icon": "#534AB7",
-        "code": "K1",
-        "next": "rd_k_val"
-      },
-      {
-        "label": "Total inventory locations",
-        "sub": "R&D location count",
-        "icon": "#534AB7",
-        "code": "K2",
-        "next": "rd_k_loc"
-      },
-      {
-        "label": "Total products",
-        "sub": "Products in R&D",
-        "icon": "#534AB7",
-        "code": "K3",
-        "next": "rd_k_prod"
-      },
-      {
         "label": "BU wise inventory value",
         "sub": "By business vertical",
         "icon": "#534AB7",
         "code": "K4",
         "next": "rd_k_bu"
       }
-    ]
-  },
-  "rd_k_val": {
-    "bot": "Total Inventory Value (R&D) — total value of R&D inventory.",
-    "link": "Total Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123737",
-    "tags": [
-      "R&D",
-      "KPI"
-    ]
-  },
-  "rd_k_loc": {
-    "bot": "Total Inventory Locations (R&D).",
-    "link": "Total Inventory Locations",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123744",
-    "tags": [
-      "R&D",
-      "KPI"
-    ]
-  },
-  "rd_k_prod": {
-    "bot": "Total Products (R&D).",
-    "link": "Total Products",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123751",
-    "tags": [
-      "R&D",
-      "KPI"
     ]
   },
   "rd_k_bu": {
@@ -2485,107 +1045,6 @@
     "tags": [
       "R&D",
       "BU"
-    ]
-  },
-  "rd_material": {
-    "bot": "R&D stock by material type:",
-    "options": [
-      {
-        "label": "Raw material",
-        "sub": "Raw materials in R&D",
-        "icon": "#534AB7",
-        "code": "M1",
-        "next": "rd_m_raw"
-      },
-      {
-        "label": "Packing material",
-        "sub": "Packing materials in R&D",
-        "icon": "#534AB7",
-        "code": "M2",
-        "next": "rd_m_pack"
-      },
-      {
-        "label": "Finished goods",
-        "sub": "Finished goods in R&D",
-        "icon": "#534AB7",
-        "code": "M3",
-        "next": "rd_m_fg"
-      },
-      {
-        "label": "Operational",
-        "sub": "Operational stock in R&D",
-        "icon": "#534AB7",
-        "code": "M4",
-        "next": "rd_m_ops"
-      },
-      {
-        "label": "Under testing",
-        "sub": "Testing stock in R&D",
-        "icon": "#534AB7",
-        "code": "M5",
-        "next": "rd_m_test"
-      },
-      {
-        "label": "Failed / damaged / rejected",
-        "sub": "Non-usable stock in R&D",
-        "icon": "#534AB7",
-        "code": "M6",
-        "next": "rd_m_fail"
-      }
-    ]
-  },
-  "rd_m_raw": {
-    "bot": "Raw Material Inventory Value (R&D).",
-    "link": "Raw Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123758",
-    "tags": [
-      "R&D",
-      "Raw Material"
-    ]
-  },
-  "rd_m_pack": {
-    "bot": "Packing Material Inventory Value (R&D).",
-    "link": "Packing Material Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123767",
-    "tags": [
-      "R&D",
-      "Packing"
-    ]
-  },
-  "rd_m_fg": {
-    "bot": "Finished Goods Inventory Value (R&D).",
-    "link": "Finished Goods Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123776",
-    "tags": [
-      "R&D",
-      "Finished Goods"
-    ]
-  },
-  "rd_m_ops": {
-    "bot": "Operational Inventory Value (R&D).",
-    "link": "Operational Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123785",
-    "tags": [
-      "R&D",
-      "Operational"
-    ]
-  },
-  "rd_m_test": {
-    "bot": "Under Testing Inventory Value (R&D).",
-    "link": "Under Testing Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123794",
-    "tags": [
-      "R&D",
-      "Quality"
-    ]
-  },
-  "rd_m_fail": {
-    "bot": "Failed/Damaged/Rejected (R&D).",
-    "link": "Failed/Damaged/Rejected Inventory Value",
-    "url": "https://analytics.zoho.in/workspace/398702000004768651/view/398702000008123803",
-    "tags": [
-      "R&D",
-      "Damaged"
     ]
   },
   "rd_breakdown": {
